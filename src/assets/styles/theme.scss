@@ -1,0 +1,24 @@
+:root {
+  --app-bg: #f5f7fa;
+  --app-panel-bg: #fff;
+  --app-sidebar-bg: #fff;
+  --app-border: #e4e7ed;
+  --app-text: #303133;
+  --app-text-secondary: #909399;
+}
+
+html.dark {
+  --app-bg: #141414;
+  --app-panel-bg: #1d1e1f;
+  --app-sidebar-bg: #1d1e1f;
+  --app-border: #414243;
+  --app-text: #e5eaf3;
+  --app-text-secondary: #a3a6ad;
+}
+
+body {
+  margin: 0;
+  font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif;
+  background: var(--app-bg);
+  color: var(--app-text);
+}
